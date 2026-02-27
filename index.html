@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link11</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.97); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .animate-fade-in-up {
+            opacity: 0;
+            animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .animate-fade-in {
+            opacity: 0;
+            animation: fadeIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .animate-scale-in {
+            opacity: 0;
+            animation: scaleIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .delay-0 { animation-delay: 0ms; }
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+
+        .text-balance { text-wrap: balance; }
+        
+        /* Custom font smoothing for that crisp editorial look */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+<body class="bg-white text-black font-sans selection:bg-black selection:text-white overflow-x-hidden">
+
+    <div class="px-4 py-4 md:px-6 md:py-6 max-w-[1800px] mx-auto w-full">
+        
+        <!-- Navigation -->
+        <nav class="grid grid-cols-2 md:grid-cols-12 gap-4 text-[14px] leading-none tracking-tight animate-fade-in delay-0">
+            <div class="col-span-1 md:col-span-3">
+                <a href="#" class="hover:opacity-70 transition-opacity duration-200">Link11</a>
+            </div>
+            <div class="hidden md:block md:col-span-2">
+                <a href="#" class="hover:opacity-70 transition-opacity duration-200">Solutions</a>
+            </div>
+            <div class="hidden md:block md:col-span-4">
+                <a href="#" class="hover:opacity-70 transition-opacity duration-200">Platform</a>
+            </div>
+            <div class="hidden md:block md:col-span-2">
+                <a href="#" class="hover:opacity-70 transition-opacity duration-200">Resources</a>
+            </div>
+            <div class="col-span-1 md:col-span-1 text-right">
+                <a href="#" class="hover:opacity-70 transition-opacity duration-200">Contact</a>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <main class="mt-[20vh] md:mt-[28vh] mb-[15vh] md:mb-[22vh]">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+                <h1 class="col-span-1 md:col-span-9 text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] leading-tight tracking-tight font-normal text-balance animate-fade-in-up delay-100">
+                    Link11 ensures continuous availability and digital resilience. We provide patented, AI-powered cloud security and automated DDoS mitigation services to defend critical infrastructure against complex, evolving cyber threats.
+                </h1>
+                <div class="col-span-1 md:col-span-9 mt-8 animate-fade-in-up delay-200">
+                    <a href="#" class="inline-block bg-[#2563eb] text-white px-6 py-3 rounded hover:opacity-90 active:scale-[0.97] transition-all duration-200">Explore Solutions</a>
+                </div>
+            </div>
+        </main>
+
+        <!-- First Project (Hero Viewport Context) -->
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-x-4 gap-y-3 pb-20">
+            
+            <!-- Project Meta -->
+            <div class="col-span-1 md:col-start-4 md:col-span-2 text-[14px] leading-snug tracking-tight animate-fade-in-up delay-200">
+                Automated DDoS Mitigation
+            </div>
+            <div class="col-span-1 md:col-start-6 md:col-span-7 text-[14px] leading-relaxed text-pretty max-w-2xl tracking-tight text-[#8c8c8c] animate-fade-in-up delay-200 mb-2 md:mb-0">
+                Protect your enterprise IT and overcome data residency concerns with our EU-based sovereign cloud infrastructure and full WAAP suites.
+            </div>
+
+            <!-- Project Image -->
+            <div class="col-span-1 md:col-start-4 md:col-span-9 animate-scale-in delay-300">
+                <div class="relative w-full overflow-hidden bg-[#f0f0f0]">
+                    <img 
+                        src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" 
+                        alt="Cybersecurity and Server Infrastructure" 
+                        class="w-full h-auto object-cover block hover:scale-[1.02] transition-transform duration-700 ease-out"
+                    />
+                </div>
+            </div>
+            
+        </section>
+
+    </div>
+
+</body>
+</html>
